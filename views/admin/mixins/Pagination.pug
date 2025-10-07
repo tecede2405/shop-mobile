@@ -1,0 +1,22 @@
+mixin pagination(pagination)
+     nav 
+        ul(class="pagination mt-2")
+        
+            //- Nếu trang hiện tại lớn hơn 1 thì mới hiện button này
+            if(pagination.currentPage>1)
+                li( class="page-item")
+                    button(class="page-link" button-pagination=pagination.currentPage - 1) Trang trước
+
+            //- dùng vòng lặp để tạo pagination theo totalpage
+            - for(var i = 1; i<= pagination.totalPage ; i++)
+                li( class=`page-item ${pagination.currentPage == i ? "active":""}`)
+                    button(
+                        class="page-link"
+                        button-pagination=i
+                    ) #{i}
+            
+            
+            //- Nếu trang hiện tại nhỏ hơn tổng số trang thì mới hiện button này
+            if(pagination.currentPage < pagination.totalPage)
+                li( class="page-item")
+                    button(class="page-link" button-pagination=pagination.currentPage + 1 ) Trang sau
