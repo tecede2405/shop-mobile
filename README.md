@@ -1,0 +1,1 @@
+Trang này là project trong quá trình học, khi truy cập sẽ đưa đến trang chủ và trang sản phẩm trên headers, để truy cập admin thì phải thêm /admin/products vào sau url mới vào được, mình chỉ mới học đến đây nên không thể tạo tính năng đăng nhập đăng ký được, nhưng mà cũng sớm update thêm tính năng để bạn có thể trải nghiệm tốt hơn và sửa lại UI đẹp hơn. Cảm ơn bạn đã đọc .
